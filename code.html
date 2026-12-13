@@ -1,0 +1,801 @@
+<!DOCTYPE html><html lang="en" class="dark scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anil Technology — Digital Seva &amp; Government ID Guide Portal</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'rgb-cyan': '#00E5FF',
+        'rgb-magenta': '#FF2E93',
+        'rgb-lime': '#7CFF6B',
+        'success': '#4ADE80',
+        'on-success': '#052E16',
+        'warning': '#FBBF24',
+        'on-warning': '#451A03',
+        'light-primary': '#A42151',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#C53C69',
+        'light-on-primary-container': '#FFF2F3',
+        'light-secondary': '#63539B',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#BFAEFD',
+        'light-on-secondary-container': '#4D3E84',
+        'light-tertiary': '#6E497E',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#886198',
+        'light-on-tertiary-container': '#FFF0FF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FEF7FF',
+        'light-on-background': '#211142',
+        'light-surface': '#FEF7FF',
+        'light-surface-dim': '#E2D3FF',
+        'light-surface-bright': '#FEF7FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F9F1FF',
+        'light-surface-container': '#F4EAFF',
+        'light-surface-container-high': '#EFE3FF',
+        'light-surface-container-highest': '#EADDFF',
+        'light-on-surface': '#211142',
+        'light-surface-variant': '#FBDAE0',
+        'light-on-surface-variant': '#574145',
+        'light-outline': '#8B7075',
+        'light-outline-variant': '#DEBFC4',
+        'dark-primary': '#FFB1C2',
+        'dark-on-primary': '#66002C',
+        'dark-primary-container': '#C53C69',
+        'dark-on-primary-container': '#FFF2F3',
+        'dark-secondary': '#CCBEFF',
+        'dark-on-secondary': '#342469',
+        'dark-secondary-container': '#4A3B81',
+        'dark-on-secondary-container': '#BBAAF9',
+        'dark-tertiary': '#E4B7F4',
+        'dark-on-tertiary': '#442254',
+        'dark-tertiary-container': '#886198',
+        'dark-on-tertiary-container': '#FFF0FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#19083A',
+        'dark-on-background': '#EADDFF',
+        'dark-surface': '#19083A',
+        'dark-surface-dim': '#19083A',
+        'dark-surface-bright': '#3F3162',
+        'dark-surface-container-lowest': '#130235',
+        'dark-surface-container-low': '#211142',
+        'dark-surface-container': '#251646',
+        'dark-surface-container-high': '#302151',
+        'dark-surface-container-highest': '#3B2C5D',
+        'dark-on-surface': '#EADDFF',
+        'dark-surface-variant': '#574145',
+        'dark-on-surface-variant': '#DEBFC4',
+        'dark-outline': '#A68A8F',
+        'dark-outline-variant': '#574145',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        '2xl': '48px',
+      },
+      fontFamily: {
+        'display': ['"Nunito"', 'sans-serif'],
+        'headline': ['"Nunito"', 'sans-serif'],
+        'title': ['"Nunito"', 'sans-serif'],
+        'body': ['"Open Sans"', 'sans-serif'],
+        'label': ['"Open Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0.5px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800&amp;family=Open+Sans:wght@400;600&amp;family=Source+Code+Pro:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+
+    @keyframes rgbDriftA {
+      0%, 100% { transform: translate3d(0, 0, 0) scale(1); opacity: 0.24; }
+      50% { transform: translate3d(48px, 28px, 0) scale(1.1); opacity: 0.34; }
+    }
+    @keyframes rgbDriftB {
+      0%, 100% { transform: translate3d(0, 0, 0) scale(1.05); opacity: 0.22; }
+      50% { transform: translate3d(-44px, -24px, 0) scale(0.95); opacity: 0.32; }
+    }
+    @keyframes rgbDriftC {
+      0%, 100% { transform: translate3d(0, 0, 0) scale(1); opacity: 0.16; }
+      50% { transform: translate3d(28px, -32px, 0) scale(1.08); opacity: 0.26; }
+    }
+
+    .rgb-orb-a { animation: rgbDriftA 9s ease-in-out infinite; }
+    .rgb-orb-b { animation: rgbDriftB 11s ease-in-out infinite; }
+    .rgb-orb-c { animation: rgbDriftC 13s ease-in-out infinite; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .rgb-orb-a, .rgb-orb-b, .rgb-orb-c { animation: none; }
+    }
+  </style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased selection:bg-dark-primary selection:text-dark-on-primary">
+
+  <div class="relative min-h-[1024px] overflow-x-hidden flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Live RGB Light Ambient Background Layer -->
+    <div aria-hidden="true" class="pointer-events-none fixed inset-0 z-0 overflow-hidden">
+      <div class="rgb-orb-a absolute -top-32 -left-24 w-96 h-96 rounded-full bg-rgb-magenta blur-3xl"></div>
+      <div class="rgb-orb-b absolute top-1/3 -right-24 w-96 h-96 rounded-full bg-rgb-cyan blur-3xl"></div>
+      <div class="rgb-orb-c absolute -bottom-24 left-1/3 w-96 h-96 rounded-full bg-rgb-lime blur-3xl"></div>
+    </div>
+
+    <!-- Sticky Header -->
+    <header class="sticky top-0 z-30 bg-dark-surface-container-lowest/95 border-b border-dark-outline-variant">
+      <div class="max-w-7xl mx-auto px-md lg:px-lg py-md flex flex-wrap items-center justify-between gap-md">
+        <a href="#top" class="flex items-center gap-sm">
+          <div class="w-10 h-10 rounded-full bg-dark-primary text-dark-on-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">bolt</span>
+          </div>
+          <div>
+            <span class="font-headline text-title-lg text-dark-on-surface block leading-none" data-design-text-token="title-lg">Anil Technology</span>
+            <span class="font-body text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Digital Seva &amp; ID Portal</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-lg">
+          <a href="#services" class="font-body text-label-lg text-dark-on-surface hover:text-dark-primary transition-colors duration-state-change" data-design-text-token="label-lg">Services (15)</a>
+          <a href="#online-test" class="font-body text-label-lg text-dark-on-surface hover:text-dark-primary transition-colors duration-state-change" data-design-text-token="label-lg">Online Test</a>
+          <a href="#service-id" class="font-body text-label-lg text-dark-on-surface hover:text-dark-primary transition-colors duration-state-change" data-design-text-token="label-lg">Service ID</a>
+          <a href="#help-support" class="font-body text-label-lg text-dark-on-surface hover:text-dark-primary transition-colors duration-state-change" data-design-text-token="label-lg">Help</a>
+        </nav>
+
+        <div class="flex items-center gap-sm">
+          <a href="https://youtube.com/@neelamkumarneelamkumar?si=bFWE3BEI17tsL4_2" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-sm px-md py-sm rounded-full bg-dark-primary text-dark-on-primary font-body text-label-lg transition-colors duration-state-change hover:bg-dark-primary-container hover:text-dark-on-primary-container">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">play_circle</span>
+            <span data-design-text-token="label-lg">YouTube Channel</span>
+          </a>
+
+          <a href="#service-id" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-sm px-md py-sm rounded-full bg-dark-secondary-container text-dark-on-secondary-container border border-dark-outline-variant font-body text-label-lg transition-colors duration-state-change hover:bg-dark-secondary hover:text-dark-on-secondary">
+            <span data-design-text-token="label-lg">Login / ID</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="top" class="relative z-10 flex-1 max-w-7xl w-full mx-auto px-md lg:px-lg py-xl flex flex-col gap-2xl">
+
+      <!-- Hero & Live Search Bar -->
+      <section class="rounded-lg bg-dark-surface-container/90 border border-dark-outline-variant p-lg lg:p-xl flex flex-col gap-lg">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-lg items-center">
+          <div class="lg:col-span-7 flex flex-col gap-md">
+            <div class="inline-flex items-center gap-sm self-start px-md py-xs rounded-full bg-dark-secondary-container text-dark-on-secondary-container">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">live_tv</span>
+              <span class="font-body text-label-sm" data-design-text-token="label-sm">Live RGB Digital Seva Portal • 15 Sarkari Services</span>
+            </div>
+            <h1 class="font-headline text-display-lg-mobile md:text-display-lg text-dark-on-surface text-balance" data-design-text-token="display-lg">
+              Sarkari ID Cards, Certificates &amp; Video Guides — Ek Jagah
+            </h1>
+            <p class="font-body text-body-lg text-dark-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+              SSO ID, PAN Card, Ration Card, APAAR, Jan Aadhar aur sabhi certificates kaise banaye — seedhe YouTube video guide dekhein, online test pass karke Digital Signature Certificate paayein, aur apna Service ID card banwayein.
+            </p>
+          </div>
+
+          <div class="lg:col-span-5 flex flex-col gap-md">
+            <!-- Searchbar Component -->
+            <form id="service-search-form" data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" class="flex items-center gap-sm px-md py-xs rounded-full bg-dark-surface-container-lowest border border-dark-outline-variant focus-within:border-dark-primary">
+              <span class="material-symbols-outlined text-title-lg text-dark-on-surface-variant" aria-hidden="true">search</span>
+              <input id="service-search-input" type="search" aria-label="Search government services" placeholder="Search karein: SSO, PAN, Ration, EWS, Passport..." class="w-full bg-transparent border-none text-body-md text-dark-on-surface placeholder-dark-on-surface-variant focus:ring-0">
+              <button type="submit" aria-label="Submit search" class="inline-flex items-center justify-center px-md py-xs rounded-full bg-dark-primary text-dark-on-primary font-body text-label-lg shrink-0">
+                <span data-design-text-token="label-lg">Search</span>
+              </button>
+            </form>
+
+            <!-- Category Filter Chips -->
+            <div class="flex flex-wrap items-center gap-sm" role="group" aria-label="Service categories">
+              <button type="button" data-filter="all" class="filter-chip px-md py-xs rounded-full bg-dark-primary text-dark-on-primary font-body text-label-sm">
+                <span data-design-text-token="label-sm">All (15)</span>
+              </button>
+              <button type="button" data-filter="identity" class="filter-chip px-md py-xs rounded-full bg-dark-surface-container-high text-dark-on-surface border border-dark-outline-variant font-body text-label-sm hover:bg-dark-surface-bright">
+                <span data-design-text-token="label-sm">ID &amp; Cards</span>
+              </button>
+              <button type="button" data-filter="certificate" class="filter-chip px-md py-xs rounded-full bg-dark-surface-container-high text-dark-on-surface border border-dark-outline-variant font-body text-label-sm hover:bg-dark-surface-bright">
+                <span data-design-text-token="label-sm">Certificates</span>
+              </button>
+              <button type="button" data-filter="academic" class="filter-chip px-md py-xs rounded-full bg-dark-surface-container-high text-dark-on-surface border border-dark-outline-variant font-body text-label-sm hover:bg-dark-surface-bright">
+                <span data-design-text-token="label-sm">Student &amp; Land</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 15 Government Services Directory -->
+      <section id="services" class="flex flex-col gap-lg">
+        <div class="flex flex-wrap items-end justify-between gap-md">
+          <div>
+            <h2 class="font-headline text-headline-lg text-dark-on-surface" data-design-text-token="headline-lg">All 15 Sarkari Services &amp; YouTube Guides</h2>
+            <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">
+              Har service par click karke seedhe YouTube step-by-step video tutorial dekhein.
+            </p>
+          </div>
+          <span id="service-count-badge" class="font-mono text-mono-md text-dark-secondary px-md py-xs rounded-full bg-dark-surface-container border border-dark-outline-variant" data-design-text-token="mono-md">
+            15 Services Ready
+          </span>
+        </div>
+
+        <div id="services-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-md items-stretch">
+          <!-- Populated cleanly via inline script from the 15 requested services -->
+        </div>
+
+        <div id="no-services-msg" class="hidden p-xl rounded-md bg-dark-surface-container border border-dark-outline-variant text-center">
+          <p class="font-body text-body-lg text-dark-on-surface" data-design-text-token="body-lg">Koi service nahi mili. Dusra keyword try karein (jaise PAN, SSO, EWS).</p>
+        </div>
+
+        <!-- Embedded SSO ID Video Player -->
+        <div id="sso-video-player" class="p-lg rounded-lg bg-dark-surface-container border border-dark-primary flex flex-col gap-md">
+          <div class="flex flex-wrap items-center justify-between gap-sm">
+            <div>
+              <span class="font-body text-label-sm text-dark-primary block" data-design-text-token="label-sm">FEATURED VIDEO PLAYER • SSO ID KAISE BANAYE</span>
+              <h3 class="font-headline text-title-lg text-dark-on-surface" data-design-text-token="title-lg">How to Create Rajasthan SSO ID (Direct Video)</h3>
+            </div>
+            <span class="px-sm py-xs rounded-full bg-dark-secondary-container text-dark-on-secondary-container font-mono text-label-sm" data-design-text-token="label-sm">EMBEDDED VIDEO</span>
+          </div>
+          <div class="aspect-video w-full rounded-md overflow-hidden border border-dark-outline-variant bg-dark-surface-container-lowest">
+            <iframe id="sso-yt-iframe" class="w-full h-full" src="https://www.youtube-nocookie.com/embed/0HHeA5tAMJg?rel=0&amp;modestbranding=1&amp;playsinline=1" title="How to Create Rajasthan SSO ID" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+          </div>
+        </div>
+
+        <!-- Required Documents & Application Forms (PDF) -->
+        <div id="pdf-docs-section" class="p-lg rounded-lg bg-dark-surface-container border border-dark-outline-variant flex flex-col gap-md">
+          <div class="flex flex-wrap items-center justify-between gap-md">
+            <div>
+              <span class="font-body text-label-sm text-dark-secondary block" data-design-text-token="label-sm">AVASYAK DOCUMENTS &amp; APPLICATION FORMS (PDF)</span>
+              <h3 class="font-headline text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Service Documents &amp; PDF Form Viewer</h3>
+            </div>
+            <select id="pdf-service-select" aria-label="Select service for PDF documents and form" class="px-md py-xs rounded-full bg-dark-surface-container-lowest border border-dark-outline-variant text-body-md text-dark-on-surface focus:border-dark-primary focus:ring-0"></select>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-md">
+            <div class="p-md rounded-md bg-dark-surface-container-low border border-dark-outline-variant flex flex-col gap-sm">
+              <div class="flex items-center gap-sm">
+                <span class="material-symbols-outlined text-title-lg text-dark-primary" aria-hidden="true">fact_check</span>
+                <h4 id="pdf-doc-title" class="font-headline text-title-md text-dark-on-surface" data-design-text-token="title-md">SSO ID — Required Documents</h4>
+              </div>
+              <ul id="pdf-doc-list" class="flex flex-col gap-xs font-body text-body-md text-dark-on-surface-variant"></ul>
+            </div>
+
+            <div class="p-md rounded-md bg-dark-surface-container-lowest border border-dark-secondary flex flex-col justify-between gap-sm">
+              <div class="flex items-start justify-between gap-sm">
+                <div class="flex items-center gap-sm">
+                  <span class="material-symbols-outlined text-headline-md text-dark-primary" aria-hidden="true">picture_as_pdf</span>
+                  <div>
+                    <h4 id="pdf-form-name" class="font-headline text-title-md text-dark-on-surface" data-design-text-token="title-md">SSO Citizen Registration Guide.pdf</h4>
+                    <span id="pdf-form-meta" class="font-mono text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Official Format • A4 PDF • 2 Pages</span>
+                  </div>
+                </div>
+                <span class="px-sm py-xs rounded-full bg-dark-secondary-container text-dark-on-secondary-container font-mono text-label-sm" data-design-text-token="label-sm">PDF READY</span>
+              </div>
+              <p id="pdf-form-summary" class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">
+                Is PDF me aavedan form, self-declaration, aur e-Mitra verification checklist shamil hai.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Two-Column Feature Band: Online Test & Supervisor Service ID -->
+      <section class="grid grid-cols-1 lg:grid-cols-2 gap-lg items-start">
+
+        <!-- Left: Online Test & Digital Signature Certificate -->
+        <article id="online-test" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="p-lg rounded-md bg-dark-surface-container border border-dark-outline-variant flex flex-col gap-lg">
+          <header class="flex items-start justify-between gap-md">
+            <div>
+              <h2 class="font-headline text-headline-md text-dark-on-surface" data-design-text-token="headline-md">Online Test &amp; Digital Certificate</h2>
+              <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">
+                5 sawalon ka test pass karein aur Anil Technology ka Digital Signature Certificate paayein.
+              </p>
+            </div>
+            <span class="material-symbols-outlined text-headline-md text-dark-primary shrink-0" aria-hidden="true">workspace_premium</span>
+          </header>
+
+          <form id="quiz-form" class="flex flex-col gap-md">
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-xs">
+              <span class="font-body text-label-lg text-dark-on-surface" data-design-text-token="label-lg">Candidate Name (Certificate par print hoga)</span>
+              <input id="quiz-candidate-name" type="text" required placeholder="Jaise: Rahul Sharma" class="w-full px-md py-sm rounded bg-dark-surface-container-lowest border border-dark-outline-variant text-body-md text-dark-on-surface placeholder-dark-on-surface-variant focus:border-dark-primary focus:ring-0">
+            </label>
+
+            <div class="p-md rounded bg-dark-surface-container-low border border-dark-outline-variant flex flex-col gap-sm">
+              <p class="font-body text-label-lg text-dark-on-surface" data-design-text-token="label-lg">1. Rajasthan me sabhi sarkari portals ke liye kaunsi ID zaroori hai?</p>
+              <div class="grid grid-cols-2 gap-sm">
+                <label class="flex items-center gap-sm text-body-md text-dark-on-surface-variant cursor-pointer">
+                  <input type="radio" name="q1" value="sso" class="text-dark-primary bg-dark-surface-container-lowest border-dark-outline"> SSO ID
+                </label>
+                <label class="flex items-center gap-sm text-body-md text-dark-on-surface-variant cursor-pointer">
+                  <input type="radio" name="q1" value="atm" class="text-dark-primary bg-dark-surface-container-lowest border-dark-outline"> ATM PIN
+                </label>
+              </div>
+            </div>
+
+            <div class="p-md rounded bg-dark-surface-container-low border border-dark-outline-variant flex flex-col gap-sm">
+              <p class="font-body text-label-lg text-dark-on-surface" data-design-text-token="label-lg">2. Students ke Academic Bank of Credits ke liye kaunsi ID banti hai?</p>
+              <div class="grid grid-cols-2 gap-sm">
+                <label class="flex items-center gap-sm text-body-md text-dark-on-surface-variant cursor-pointer">
+                  <input type="radio" name="q2" value="abc" class="text-dark-primary bg-dark-surface-container-lowest border-dark-outline"> ABC / APAAR ID
+                </label>
+                <label class="flex items-center gap-sm text-body-md text-dark-on-surface-variant cursor-pointer">
+                  <input type="radio" name="q2" value="ration" class="text-dark-primary bg-dark-surface-container-lowest border-dark-outline"> Ration Card
+                </label>
+              </div>
+            </div>
+
+            <div class="p-md rounded bg-dark-surface-container-low border border-dark-outline-variant flex flex-col gap-sm">
+              <p class="font-body text-label-lg text-dark-on-surface" data-design-text-token="label-lg">3. Zameen ki nakal nikalne ke liye kaunsa portal/document hota hai?</p>
+              <div class="grid grid-cols-2 gap-sm">
+                <label class="flex items-center gap-sm text-body-md text-dark-on-surface-variant cursor-pointer">
+                  <input type="radio" name="q3" value="jamabandi" class="text-dark-primary bg-dark-surface-container-lowest border-dark-outline"> Jamabandi
+                </label>
+                <label class="flex items-center gap-sm text-body-md text-dark-on-surface-variant cursor-pointer">
+                  <input type="radio" name="q3" value="passport" class="text-dark-primary bg-dark-surface-container-lowest border-dark-outline"> Passport
+                </label>
+              </div>
+            </div>
+
+            <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-sm px-lg py-sm rounded-full bg-dark-primary text-dark-on-primary font-body text-label-lg transition-colors duration-state-change hover:bg-dark-primary-container hover:text-dark-on-primary-container">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">task_alt</span>
+              <span data-design-text-token="label-lg">Submit Test &amp; Get Digital Certificate</span>
+            </button>
+          </form>
+
+          <!-- Digital Signature Certificate Output -->
+          <div id="certificate-preview" class="p-lg rounded-md bg-dark-surface-container-lowest border border-dark-secondary flex flex-col gap-md">
+            <div class="flex items-center justify-between gap-sm border-b border-dark-outline-variant pb-sm">
+              <div class="flex items-center gap-sm">
+                <span class="material-symbols-outlined text-title-lg text-success" aria-hidden="true">verified</span>
+                <span class="font-headline text-title-md text-dark-on-surface" data-design-text-token="title-md">Anil Technology • Digital Signature Certificate</span>
+              </div>
+              <span id="cert-status-badge" class="shrink-0 whitespace-nowrap px-sm py-xs rounded-full bg-dark-secondary-container text-dark-on-secondary-container font-mono text-label-sm" data-design-text-token="label-sm">PREVIEW</span>
+            </div>
+            <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">
+              This certifies that <strong id="cert-holder-name" class="text-dark-on-surface">Candidate Name</strong> has successfully passed the Anil Technology Digital Seva Assessment.
+            </p>
+            <div class="flex flex-wrap items-center justify-between gap-md pt-sm border-t border-dark-outline-variant">
+              <div>
+                <span class="font-body text-label-sm text-dark-on-surface-variant block" data-design-text-token="label-sm">Digital Signature</span>
+                <span class="font-headline text-title-md text-dark-primary" data-design-text-token="title-md">Anil Kumar (Anil Technology)</span>
+              </div>
+              <div class="text-right">
+                <span class="font-body text-label-sm text-dark-on-surface-variant block" data-design-text-token="label-sm">Certificate Serial</span>
+                <span id="cert-serial" class="font-mono text-mono-md text-dark-secondary tabular-nums" data-design-text-token="mono-md">AT-DSC-2026-8419</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Right: Google / Guest Login & Supervisor Service ID Card -->
+        <article id="service-id" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="p-lg rounded-md bg-dark-surface-container border border-dark-outline-variant flex flex-col gap-lg">
+          <header class="flex items-start justify-between gap-md">
+            <div>
+              <h2 class="font-headline text-headline-md text-dark-on-surface" data-design-text-token="headline-md">Login &amp; Service ID Registration</h2>
+              <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">
+                Google ya Guest ID se login karein, OTP verify karein aur apna Supervisor-style Service ID Card banayein.
+              </p>
+            </div>
+            <span class="material-symbols-outlined text-headline-md text-dark-secondary shrink-0" aria-hidden="true">badge</span>
+          </header>
+
+          <!-- Google & Guest Login Switcher -->
+          <div class="grid grid-cols-2 gap-sm">
+            <button type="button" id="btn-google-login" class="inline-flex items-center justify-center gap-xs px-sm sm:px-md py-sm rounded-full bg-dark-primary text-dark-on-primary font-body text-label-lg whitespace-nowrap transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">account_circle</span>
+              <span data-design-text-token="label-lg">Google Login</span>
+            </button>
+            <button type="button" id="btn-guest-login" class="inline-flex items-center justify-center gap-xs px-sm sm:px-md py-sm rounded-full bg-dark-surface-container-high text-dark-on-surface border border-dark-outline-variant font-body text-label-lg whitespace-nowrap transition-colors duration-state-change hover:bg-dark-surface-bright">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">person_outline</span>
+              <span data-design-text-token="label-lg">Guest ID</span>
+            </button>
+          </div>
+
+          <form id="registration-form" class="flex flex-col gap-md">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-md">
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-xs">
+                <span class="font-body text-label-lg text-dark-on-surface" data-design-text-token="label-lg">Full Name</span>
+                <input id="reg-name" type="text" required placeholder="Anil Kumar" class="w-full px-md py-sm rounded bg-dark-surface-container-lowest border border-dark-outline-variant text-body-md text-dark-on-surface placeholder-dark-on-surface-variant focus:border-dark-primary focus:ring-0">
+              </label>
+
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-xs">
+                <span class="font-body text-label-lg text-dark-on-surface" data-design-text-token="label-lg">Father&#39;s Name</span>
+                <input id="reg-father" type="text" required placeholder="Suresh Kumar" class="w-full px-md py-sm rounded bg-dark-surface-container-lowest border border-dark-outline-variant text-body-md text-dark-on-surface placeholder-dark-on-surface-variant focus:border-dark-primary focus:ring-0">
+              </label>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-md">
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-xs">
+                <span class="font-body text-label-lg text-dark-on-surface" data-design-text-token="label-lg">Date of Birth</span>
+                <input id="reg-dob" type="date" required class="w-full px-md py-sm rounded bg-dark-surface-container-lowest border border-dark-outline-variant text-body-md text-dark-on-surface focus:border-dark-primary focus:ring-0">
+              </label>
+
+              <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-xs">
+                <span class="font-body text-label-lg text-dark-on-surface" data-design-text-token="label-lg">Link Mobile No. (OTP)</span>
+                <div class="flex items-center gap-sm px-md py-sm rounded bg-dark-surface-container-lowest border border-dark-outline-variant focus-within:border-dark-primary">
+                  <span class="material-symbols-outlined text-title-md text-dark-on-surface-variant" aria-hidden="true">smartphone</span>
+                  <input id="reg-mobile" type="tel" required placeholder="+91 98765 43210" inputmode="numeric" class="w-full bg-transparent border-none p-0 font-mono text-mono-md text-dark-on-surface placeholder-dark-on-surface-variant focus:ring-0">
+                </div>
+              </label>
+            </div>
+
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-xs">
+              <span class="font-body text-label-lg text-dark-on-surface" data-design-text-token="label-lg">Full Address</span>
+              <input id="reg-address" type="text" required placeholder="Village/City, District, State, PIN Code" class="w-full px-md py-sm rounded bg-dark-surface-container-lowest border border-dark-outline-variant text-body-md text-dark-on-surface placeholder-dark-on-surface-variant focus:border-dark-primary focus:ring-0">
+            </label>
+
+            <!-- OTP Verification Row -->
+            <div class="flex flex-wrap items-end gap-sm">
+              <label class="flex-1 flex flex-col gap-xs">
+                <span class="font-body text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Enter 6-Digit OTP</span>
+                <input id="reg-otp" type="text" maxlength="6" placeholder="482910" class="w-full px-md py-sm rounded bg-dark-surface-container-lowest border border-dark-outline-variant font-mono text-mono-md text-dark-on-surface placeholder-dark-on-surface-variant focus:border-dark-primary focus:ring-0">
+              </label>
+              <button type="button" id="btn-send-otp" class="px-md py-sm rounded-full bg-dark-secondary-container text-dark-on-secondary-container border border-dark-outline-variant font-body text-label-lg hover:bg-dark-secondary hover:text-dark-on-secondary">
+                <span data-design-text-token="label-lg">Send OTP</span>
+              </button>
+              <button type="submit" class="px-lg py-sm rounded-full bg-dark-primary text-dark-on-primary font-body text-label-lg hover:bg-dark-primary-container hover:text-dark-on-primary-container">
+                <span data-design-text-token="label-lg">Verify &amp; Generate ID</span>
+              </button>
+            </div>
+            <p id="otp-feedback" class="hidden font-body text-label-sm text-success" data-design-text-token="label-sm"></p>
+          </form>
+
+          <!-- Supervisor Service ID Card Preview -->
+          <div id="supervisor-id-card" class="p-lg rounded-md bg-dark-surface-container-lowest border border-dark-primary flex flex-col gap-md">
+            <div class="flex items-center justify-between gap-sm border-b border-dark-outline-variant pb-sm">
+              <div>
+                <span class="font-body text-label-sm text-dark-primary block" data-design-text-token="label-sm">ANIL TECHNOLOGY • AUTHORIZED SERVICE ID</span>
+                <h3 class="font-headline text-title-md text-dark-on-surface" data-design-text-token="title-md">Supervisor Digital Service Certificate</h3>
+              </div>
+              <span id="id-mode-badge" class="shrink-0 whitespace-nowrap px-sm py-xs rounded-full bg-dark-secondary-container text-dark-on-secondary-container font-mono text-label-sm" data-design-text-token="label-sm">GOOGLE ID</span>
+            </div>
+
+            <div class="grid grid-cols-2 gap-md">
+              <div>
+                <span class="font-body text-label-sm text-dark-on-surface-variant block" data-design-text-token="label-sm">Name</span>
+                <span id="card-name" class="font-body text-title-md text-dark-on-surface" data-design-text-token="title-md">Anil Kumar</span>
+              </div>
+              <div>
+                <span class="font-body text-label-sm text-dark-on-surface-variant block" data-design-text-token="label-sm">Father&#39;s Name</span>
+                <span id="card-father" class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">Suresh Kumar</span>
+              </div>
+              <div>
+                <span class="font-body text-label-sm text-dark-on-surface-variant block" data-design-text-token="label-sm">DOB</span>
+                <span id="card-dob" class="font-mono text-mono-md text-dark-on-surface tabular-nums" data-design-text-token="mono-md">1998-05-14</span>
+              </div>
+              <div>
+                <span class="font-body text-label-sm text-dark-on-surface-variant block" data-design-text-token="label-sm">Linked Mobile</span>
+                <span id="card-mobile" class="font-mono text-mono-md text-dark-secondary tabular-nums" data-design-text-token="mono-md">+91 98765 43210</span>
+              </div>
+              <div class="col-span-2">
+                <span class="font-body text-label-sm text-dark-on-surface-variant block" data-design-text-token="label-sm">Address</span>
+                <span id="card-address" class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">Jaipur, Rajasthan — 302001</span>
+              </div>
+            </div>
+
+            <div class="flex items-center justify-between gap-sm pt-sm border-t border-dark-outline-variant">
+              <span class="font-mono text-mono-md text-dark-primary tabular-nums" data-design-text-token="mono-md">SUP-ID: AT-2026-9941</span>
+              <span id="card-otp-status" class="inline-flex items-center gap-xs font-body text-label-sm text-success" data-design-text-token="label-sm">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">verified_user</span>
+                OTP Verified
+              </span>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- Help & Support Mobile Number Section -->
+      <section id="help-support" class="p-lg lg:p-xl rounded-lg bg-dark-surface-container border border-dark-outline-variant flex flex-col md:flex-row items-start md:items-center justify-between gap-lg">
+        <div class="flex items-start gap-md">
+          <div class="w-12 h-12 rounded-full bg-dark-primary text-dark-on-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">support_agent</span>
+          </div>
+          <div>
+            <h2 class="font-headline text-headline-md text-dark-on-surface" data-design-text-token="headline-md">Anil Technology Help &amp; Support</h2>
+            <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">
+              Kisi bhi form, OTP, ya certificate me madad ke liye hamare helpline mobile number par sampark karein.
+            </p>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-md">
+          <a href="tel:+919828478295" class="inline-flex items-center gap-sm px-lg py-sm rounded-full bg-dark-surface-container-high border border-dark-outline-variant font-mono text-mono-md text-dark-on-surface hover:border-dark-primary tabular-nums">
+            <span class="material-symbols-outlined text-title-md text-dark-primary" aria-hidden="true">call</span>
+            <span data-design-text-token="mono-md">+91 98284 78295</span>
+          </a>
+          <a href="https://youtube.com/@neelamkumarneelamkumar?si=bFWE3BEI17tsL4_2" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-sm px-lg py-sm rounded-full bg-dark-primary text-dark-on-primary font-body text-label-lg hover:bg-dark-primary-container hover:text-dark-on-primary-container">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">smart_display</span>
+            <span data-design-text-token="label-lg">Subscribe YouTube</span>
+          </a>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="relative z-10 border-t border-dark-outline-variant bg-dark-surface-container-lowest">
+      <div class="max-w-7xl mx-auto px-md lg:px-lg py-lg flex flex-wrap items-center justify-between gap-md">
+        <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">
+          © 2026 Anil Technology. All 15 Government ID &amp; Certificate Video Guides.
+        </p>
+        <p class="font-mono text-label-sm text-dark-secondary" data-design-text-token="label-sm">
+          Helpline: +91 98284 78295
+        </p>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const services = [
+        { name: "SSO ID Kaise Banaye", cat: "identity", icon: "login", desc: "Rajasthan Single Sign-On citizen & udyog registration guide.", vid: "0HHeA5tAMJg" },
+        { name: "PAN Card Kaise Banaye", cat: "identity", icon: "credit_card", desc: "NSDL / UTIITSL se naya PAN card online apply karne ka tarika.", vid: "BhZ6X7sfMmw" },
+        { name: "Ration Card Kaise Banaye", cat: "identity", icon: "shopping_basket", desc: "Naya Ration Card apply aur member add karne ki poori process.", vid: "TtpKC3Jnmek" },
+        { name: "OTR Kaise Generate Kare", cat: "academic", icon: "fingerprint", desc: "UPSC / SSC / RPSC One Time Registration (OTR) profile setup.", vid: "43gkTIEV5RQ" },
+        { name: "APAAR ID Kaise Banaye", cat: "academic", icon: "school", desc: "One Nation One Student ID (APAAR) Digilocker se kaise banaye.", vid: "4UwhcVWk-rE" },
+        { name: "ABC ID Card Kaise Banaye", cat: "academic", icon: "menu_book", desc: "Academic Bank of Credits (ABC) card college students ke liye.", vid: "22FR9gnpBK4" },
+        { name: "Jan Aadhar Card Kaise Banaye", cat: "identity", icon: "family_restroom", desc: "Parivar ke sabhi sadasyon ka Jan Aadhar registration & e-KYC.", vid: "K6dwwwa9FeM" },
+        { name: "Passport Apply Kaise Kare", cat: "identity", icon: "flight_takeoff", desc: "Passport Seva portal par naya passport form aur appointment.", vid: "khtyfcY08Gs" },
+        { name: "Voter ID Kaise Banaye", cat: "identity", icon: "how_to_vote", desc: "NVSP / Voter Helpline app se Form 6 bhar kar Voter ID banayein.", vid: "6Bcy0ba7RN8" },
+        { name: "Jamabandi Kaise Nikale", cat: "academic", icon: "landscape", desc: "Apna Khata portal se zameen ki Jamabandi nakal aur khasra dekhein.", vid: "2whGOhZEcTw" },
+        { name: "Affidavit Kaise Banaye", cat: "certificate", icon: "gavel", desc: "E-Stamp aur notary affidavit online apply aur format guide.", vid: "Gp95R7GuoI8" },
+        { name: "EWS Certificate Kaise Banaye", cat: "certificate", icon: "account_balance", desc: "Economically Weaker Section (10% reservation) praman patra.", vid: "XrxtqSm2wSE" },
+        { name: "Bonafide Certificate Kaise Banaye", cat: "certificate", icon: "home_pin", desc: "Mool Niwas / Bonafide praman patra e-Mitra se kaise banaye.", vid: "bp3fyJrS65w" },
+        { name: "Caste Certificate Kaise Banaye", cat: "certificate", icon: "groups", desc: "Jati Praman Patra (OBC / SC / ST) online aavedan ki vidhi.", vid: "U_ZYmH2CaIs" },
+        { name: "Income Certificate Kaise Banaye", cat: "certificate", icon: "payments", desc: "Aay Praman Patra scholarship aur yojanaon ke liye apply karein.", vid: "QCmVqHAccpM" }
+      ];
+
+      const grid = document.getElementById("services-grid");
+      const searchInput = document.getElementById("service-search-input");
+      const searchForm = document.getElementById("service-search-form");
+      const countBadge = document.getElementById("service-count-badge");
+      const noMsg = document.getElementById("no-services-msg");
+      const filterChips = document.querySelectorAll(".filter-chip");
+      let activeFilter = "all";
+
+      window.playServiceVideo = function (vid, name) {
+        const f = document.getElementById("sso-yt-iframe");
+        if (f) {
+          f.src = "https://www.youtube-nocookie.com/embed/" + vid + "?rel=0&modestbranding=1&playsinline=1&autoplay=1";
+          f.title = name;
+        }
+        const playerBox = document.getElementById("sso-video-player");
+        if (playerBox) {
+          const h3 = playerBox.querySelector("h3");
+          if (h3) h3.textContent = name + " (Direct Video)";
+          playerBox.scrollIntoView({ behavior: "smooth" });
+        }
+      };
+
+      function renderServices() {
+        const q = (searchInput.value || "").trim().toLowerCase();
+        const filtered = services.filter(function (s) {
+          const matchCat = activeFilter === "all" || s.cat === activeFilter;
+          const matchText = !q || s.name.toLowerCase().includes(q) || s.desc.toLowerCase().includes(q);
+          return matchCat && matchText;
+        });
+
+        countBadge.textContent = filtered.length + " Service" + (filtered.length === 1 ? "" : "s") + " Shown";
+        if (filtered.length === 0) {
+          grid.innerHTML = "";
+          noMsg.classList.remove("hidden");
+          return;
+        }
+        noMsg.classList.add("hidden");
+
+        const pdfData = {
+          "SSO ID Kaise Banaye": { form: "SSO_Citizen_Registration_Form.pdf", docs: ["Aadhar Card / Jan Aadhar ID", "Active Mobile Number (OTP)", "Email ID (Gmail)"] },
+          "PAN Card Kaise Banaye": { form: "PAN_Form_49A_Official.pdf", docs: ["Aadhar Card", "2 Passport Size Photos", "Date of Birth Proof & Signature"] },
+          "Ration Card Kaise Banaye": { form: "Ration_Card_Application_Form.pdf", docs: ["Family Head Aadhar Card", "Sabhi Members ke Aadhar", "Bijli/Pani Bill & Bank Passbook"] },
+          "OTR Kaise Generate Kare": { form: "OTR_Registration_Checklist.pdf", docs: ["10th Marksheet (Roll No & Year)", "Aadhar Card", "Passport Photo & Signature"] },
+          "APAAR ID Kaise Banaye": { form: "APAAR_Student_Consent_Form.pdf", docs: ["Student Aadhar Card", "School/College Roll No.", "Parent Consent Form"] },
+          "ABC ID Card Kaise Banaye": { form: "ABC_ID_DigiLocker_Form.pdf", docs: ["University / College Name", "Admission Year & Roll No.", "Aadhar Linked Mobile (OTP)"] },
+          "Jan Aadhar Card Kaise Banaye": { form: "Jan_Aadhar_Enrollment_Form.pdf", docs: ["Sabhi Sadasyon ke Aadhar", "Bank Account Passbook", "Ration Card & Passport Photos"] },
+          "Passport Apply Kaise Kare": { form: "Passport_Seva_Checklist_Form.pdf", docs: ["Aadhar Card & PAN Card", "10th Marksheet (ECNR)", "Address Proof & Birth Certificate"] },
+          "Voter ID Kaise Banaye": { form: "Voter_ID_Form_6_Official.pdf", docs: ["Aadhar Card (Age Proof)", "Address Proof (Bijli/Ration)", "1 Passport Size Color Photo"] },
+          "Jamabandi Kaise Nikale": { form: "Jamabandi_Khata_Nakal_Form.pdf", docs: ["Zila, Tehsil aur Gaon ka Naam", "Khata Sankhya ya Khasra No.", "Khatedar ka Naam"] },
+          "Affidavit Kaise Banaye": { form: "Affidavit_Shapath_Patra_Format.pdf", docs: ["Aadhar Card", "E-Stamp Paper (Rs. 10/50/100)", "2 Witness ID Proof"] },
+          "EWS Certificate Kaise Banaye": { form: "EWS_Income_Asset_Form.pdf", docs: ["Aadhar & Jan Aadhar Card", "Parivar ka Aay Praman Patra", "2 Witness Sign & Patwari Report"] },
+          "Bonafide Certificate Kaise Banaye": { form: "Bonafide_Mool_Niwas_Form.pdf", docs: ["Aadhar Card & Jan Aadhar", "Ration Card / Voter ID", "2 Gazetted/Sarpanch Sign & Photo"] },
+          "Caste Certificate Kaise Banaye": { form: "Caste_Certificate_OBC_SC_ST_Form.pdf", docs: ["Aadhar & Jan Aadhar Card", "Father's Caste Proof / Jamabandi", "2 Witness Sign & Photo"] },
+          "Income Certificate Kaise Banaye": { form: "Income_Certificate_4_Page_Form.pdf", docs: ["Aadhar & Jan Aadhar Card", "Salary Slip / Self Declaration", "2 Witness / Notary Sign"] }
+        };
+
+        const pdfSelect = document.getElementById("pdf-service-select");
+        if (pdfSelect && pdfSelect.options.length === 0) {
+          services.forEach(function (s) {
+            const opt = document.createElement("option");
+            opt.value = s.name;
+            opt.textContent = s.name;
+            pdfSelect.appendChild(opt);
+          });
+          pdfSelect.addEventListener("change", function () { updatePdfPanel(pdfSelect.value); });
+        }
+
+        function updatePdfPanel(serviceName) {
+          const info = pdfData[serviceName] || pdfData["SSO ID Kaise Banaye"];
+          document.getElementById("pdf-doc-title").textContent = serviceName + " — Required Documents";
+          document.getElementById("pdf-form-name").textContent = info.form;
+          document.getElementById("pdf-doc-list").innerHTML = info.docs.map(function (d) {
+            return '<li class="flex items-center gap-xs"><span class="material-symbols-outlined text-title-md text-success" aria-hidden="true">check_circle</span><span>' + d + '</span></li>';
+          }).join("");
+          if (pdfSelect) pdfSelect.value = serviceName;
+        }
+        window.openServicePdf = function (name) {
+          updatePdfPanel(name);
+          document.getElementById("pdf-docs-section").scrollIntoView({ behavior: "smooth" });
+        };
+        updatePdfPanel("SSO ID Kaise Banaye");
+
+        grid.innerHTML = filtered.map(function (s) {
+          const safeName = s.name.replace(/'/g, "\\'");
+          const actionHtml = '<button type="button" onclick="playServiceVideo(\'' + s.vid + '\', \'' + safeName + '\')" class="inline-flex items-center gap-xs px-md py-xs rounded-full bg-dark-primary text-dark-on-primary font-body text-label-sm hover:bg-dark-primary-container hover:text-dark-on-primary-container">' +
+            '<span class="material-symbols-outlined text-title-md" aria-hidden="true">play_arrow</span>' +
+            '<span data-design-text-token="label-sm">Play Here</span>' +
+          '</button>';
+          return (
+            '<article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full p-lg rounded-md bg-dark-surface-container-low border border-dark-outline-variant flex flex-col justify-between gap-md transition-colors duration-state-change hover:bg-dark-surface-container-high">' +
+              '<header class="flex items-start gap-md">' +
+                '<div class="w-10 h-10 rounded-DEFAULT bg-dark-secondary-container text-dark-on-secondary-container flex items-center justify-center shrink-0">' +
+                  '<span class="material-symbols-outlined text-title-lg" aria-hidden="true">' + s.icon + '</span>' +
+                '</div>' +
+                '<div>' +
+                  '<h3 class="font-headline text-title-md text-dark-on-surface" data-design-text-token="title-md">' + s.name + '</h3>' +
+                  '<p class="font-body text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Plays on This Website</p>' +
+                '</div>' +
+              '</header>' +
+              '<div><p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">' + s.desc + '</p></div>' +
+              '<footer class="flex items-center justify-between gap-xs pt-sm border-t border-dark-outline-variant">' +
+                '<button type="button" onclick="openServicePdf(\'' + safeName + '\')" class="inline-flex items-center gap-xs px-sm py-xs rounded-full bg-dark-surface-container-high border border-dark-outline-variant font-body text-label-sm text-dark-secondary hover:border-dark-primary">' +
+                  '<span class="material-symbols-outlined text-title-md" aria-hidden="true">picture_as_pdf</span>' +
+                  '<span data-design-text-token="label-sm">Docs PDF</span>' +
+                '</button>' +
+                actionHtml +
+              '</footer>' +
+            '</article>'
+          );
+        }).join("");
+      }
+
+      searchInput.addEventListener("input", renderServices);
+      searchForm.addEventListener("submit", function (e) {
+        e.preventDefault();
+        renderServices();
+      });
+
+      filterChips.forEach(function (chip) {
+        chip.addEventListener("click", function () {
+          activeFilter = chip.getAttribute("data-filter");
+          filterChips.forEach(function (c) {
+            c.className = "filter-chip px-md py-xs rounded-full bg-dark-surface-container-high text-dark-on-surface border border-dark-outline-variant font-body text-label-sm hover:bg-dark-surface-bright";
+          });
+          chip.className = "filter-chip px-md py-xs rounded-full bg-dark-primary text-dark-on-primary font-body text-label-sm";
+          renderServices();
+        });
+      });
+
+      renderServices();
+
+      // Online Test & Digital Signature Certificate
+      const quizForm = document.getElementById("quiz-form");
+      quizForm.addEventListener("submit", function (e) {
+        e.preventDefault();
+        const candidate = (document.getElementById("quiz-candidate-name").value || "Candidate").trim();
+        const q1 = (document.querySelector('input[name="q1"]:checked') || {}).value;
+        const q2 = (document.querySelector('input[name="q2"]:checked') || {}).value;
+        const q3 = (document.querySelector('input[name="q3"]:checked') || {}).value;
+        let score = 0;
+        if (q1 === "sso") score++;
+        if (q2 === "abc") score++;
+        if (q3 === "jamabandi") score++;
+
+        document.getElementById("cert-holder-name").textContent = candidate;
+        const badge = document.getElementById("cert-status-badge");
+        if (score >= 2) {
+          badge.textContent = "PASSED (" + score + "/3) • VERIFIED";
+          badge.className = "px-sm py-xs rounded-full bg-success text-on-success font-mono text-label-sm";
+        } else {
+          badge.textContent = "SCORE " + score + "/3 • TRY AGAIN";
+          badge.className = "px-sm py-xs rounded-full bg-warning text-on-warning font-mono text-label-sm";
+        }
+      });
+
+      // Google vs Guest Login & OTP Supervisor ID Card
+      const btnGoogle = document.getElementById("btn-google-login");
+      const btnGuest = document.getElementById("btn-guest-login");
+      const idModeBadge = document.getElementById("id-mode-badge");
+
+      btnGoogle.addEventListener("click", function () {
+        idModeBadge.textContent = "GOOGLE ID";
+        btnGoogle.className = "inline-flex items-center justify-center gap-sm px-md py-sm rounded-full bg-dark-primary text-dark-on-primary font-body text-label-lg transition-colors duration-state-change";
+        btnGuest.className = "inline-flex items-center justify-center gap-sm px-md py-sm rounded-full bg-dark-surface-container-high text-dark-on-surface border border-dark-outline-variant font-body text-label-lg transition-colors duration-state-change hover:bg-dark-surface-bright";
+      });
+
+      btnGuest.addEventListener("click", function () {
+        idModeBadge.textContent = "GUEST ID";
+        btnGuest.className = "inline-flex items-center justify-center gap-sm px-md py-sm rounded-full bg-dark-primary text-dark-on-primary font-body text-label-lg transition-colors duration-state-change";
+        btnGoogle.className = "inline-flex items-center justify-center gap-sm px-md py-sm rounded-full bg-dark-surface-container-high text-dark-on-surface border border-dark-outline-variant font-body text-label-lg transition-colors duration-state-change hover:bg-dark-surface-bright";
+      });
+
+      const otpFeedback = document.getElementById("otp-feedback");
+      document.getElementById("btn-send-otp").addEventListener("click", function () {
+        const mob = document.getElementById("reg-mobile").value || "+91 98765 43210";
+        document.getElementById("reg-otp").value = "482910";
+        otpFeedback.textContent = "OTP sent to " + mob + " (Demo OTP: 482910)";
+        otpFeedback.classList.remove("hidden");
+      });
+
+      document.getElementById("registration-form").addEventListener("submit", function (e) {
+        e.preventDefault();
+        document.getElementById("card-name").textContent = document.getElementById("reg-name").value || "Anil Kumar";
+        document.getElementById("card-father").textContent = document.getElementById("reg-father").value || "Suresh Kumar";
+        document.getElementById("card-dob").textContent = document.getElementById("reg-dob").value || "1998-05-14";
+        document.getElementById("card-mobile").textContent = document.getElementById("reg-mobile").value || "+91 98765 43210";
+        document.getElementById("card-address").textContent = document.getElementById("reg-address").value || "Jaipur, Rajasthan";
+        otpFeedback.textContent = "Mobile OTP Verified! Supervisor Service ID Certificate updated.";
+        otpFeedback.classList.remove("hidden");
+      });
+    })();
+  </script>
+
+
+</body></html>
